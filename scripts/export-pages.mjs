@@ -8,6 +8,7 @@ export const SITE_FILES = Object.freeze([...new Set([
   '.nojekyll', 'robots.txt', 'index.html', 'styles.css', 'site-routing.js',
   'app.js', 'data.js', 'lessons.js', 'logic.js', 'speech.js', 'illustrations.js',
   'ink-pad.js', 'ui-helpers.js', 'focus-policy.js', 'spelling-timings.js',
+  'audio/phonics/er.mp3', 'audio/phonics/oa.mp3',
   ...ALL_WORDS.flatMap(({ id }) => [
     `audio/en-gb-v1/${id}.mp3`, `audio/spelling-en-gb-v1/${id}.mp3`, `images/words/${id}.svg`,
   ]),

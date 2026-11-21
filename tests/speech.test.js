@@ -48,6 +48,71 @@ function fakeSynth(initialVoices = []) {
 
 const voice = (lang) => ({ lang, name: lang });
 
+test('phonemes use only the two fixed clips and share cancellation with word and spelling playback', () => {
+  const synth = fakeSynth([voice('en-GB')]);
+  const { AudioCtor, instances } = fakeMedia();
+  const statuses = [];
+  const speaker = createSpeaker({ synth, Utterance: FakeUtterance, AudioCtor, onStatus: s => statuses.push(s) });
+  assert.equal(typeof speaker.playPhonics, 'function');
+  speaker.speak(getSpeechText(WORDS[0]));
+  assert.equal(speaker.playPhonics('er'), true);
+  assert.equal(instances[0].paused, true);
+  assert.equal(instances[1].src, 'audio/phonics/er.mp3');
+  assert.equal(instances[1].playbackRate, 1);
+  speaker.playPhonics('oa');
+  assert.equal(instances[1].paused, true);
+  assert.equal(instances[2].src, 'audio/phonics/oa.mp3');
+  speaker.speak(getSpellingText(WORDS[0]));
+  assert.equal(instances[2].paused, true);
+  const beforeStale = [...statuses];
+  instances[1].onended(); instances[1].onerror();
+  assert.deepEqual(statuses, beforeStale);
+  assert.equal(synth.spoken.length, 0);
+  for (const invalid of ['ur', '../er', 'https://example.com/er.mp3', '__proto__', 'constructor', null]) {
+    assert.equal(speaker.playPhonics(invalid), false);
+  }
+  assert.equal(instances.length, 4, 'untrusted identifiers cannot construct media');
+  speaker.playPhonics('er');
+  speaker.cancel();
+  assert.equal(instances.at(-1).paused, true);
+  assert.equal(statuses.at(-1), 'idle');
+});
+
+test('phonics failures stay visual-only and stale promise callbacks cannot take over a new word', async () => {
+  for (const mode of ['rejection', 'event', 'sync-event', 'throw', 'construction', 'missing']) {
+    let reject;
+    const promise = new Promise((_, r) => { reject = r; });
+    const media = fakeMedia(audio => {
+      if (mode === 'throw') throw Error('blocked');
+      if (mode === 'sync-event') audio.onerror();
+      return promise;
+    });
+    const synth = fakeSynth([voice('en-GB')]);
+    const statuses = [];
+    const speaker = createSpeaker({ synth, Utterance:FakeUtterance,
+      AudioCtor: mode === 'missing' ? undefined : mode === 'construction' ? class { constructor() { throw Error('unavailable'); } } : media.AudioCtor,
+      onStatus:s => statuses.push(s),
+    });
+    speaker.playPhonics('er');
+    if (mode === 'event') media.instances[0].onerror();
+    if (mode === 'rejection') { reject(Error('blocked')); await Promise.resolve(); }
+    assert.equal(statuses.at(-1), 'phonics-unavailable', mode);
+    assert.deepEqual(synth.spoken, [], 'never synthesize er/oa, IPA or letter names');
+    const afterFailure = [...statuses];
+    media.instances[0]?.onended?.(); media.instances[0]?.onerror?.();
+    assert.deepEqual(statuses, afterFailure);
+  }
+  let reject;
+  const { AudioCtor, instances } = fakeMedia(() => new Promise((_, r) => { reject = r; }));
+  const synth = fakeSynth([voice('en-GB')]); const statuses = [];
+  const speaker = createSpeaker({ AudioCtor, synth, Utterance:FakeUtterance, onStatus:s => statuses.push(s) });
+  speaker.playPhonics('oa'); const oldReject = reject;
+  speaker.speak(getSpeechText(WORDS[0])); const currentStatuses = [...statuses];
+  oldReject(Error('late')); await Promise.resolve();
+  instances[0].onerror(); instances[0].onended();
+  assert.deepEqual(statuses, currentStatuses); assert.deepEqual(synth.spoken, []);
+});
+
 // Node has neither HTMLAudioElement nor SpeechSynthesis. Only those platform
 // boundaries are faked; all routing, cancellation and statuses use createSpeaker.
 function fakeMedia(play = () => Promise.resolve()) {

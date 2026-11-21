@@ -187,3 +187,30 @@ All twenty final files fully decode and pass format, metadata, signal and SHA-25
 Eighteen recordings decode to their exact authored frame count. The `dirty` pronunciation has 11 additional quiet codec-tail frames (peak below -84 dBFS); the `one` spelling has 35 (peak below -90 dBFS). Independent WAV decoding and separate diagnostic encodings with known trailing zeros confirm end-only frame-boundary padding. No frames are missing and no speech is shifted. Those two decodes are not claimed to be sample-exact; the delivered PCM, MP3s and cues were not padded or changed to hide the difference.
 
 Only the approved fixed vocabulary, English letter names and generic sentences were sent for synthesis. No learner responses, private names or personal recordings were uploaded. Technical validation does not imply human listening, browser/device integration or publication; curriculum registration and older exact-inventory assertions remain integration dependencies.
+
+## Weekly audio — 21/11/2026
+
+Ten new words add twenty recordings and ten PCM-derived spelling entries. All 158 preceding MP3s and 79 preceding cue entries are preserved. The established directories remain `en-gb-v1/` and `spelling-en-gb-v1/`; the stock voice is still `en-GB-SoniaNeural`. The canonical word **Thursday** retains its capital letter; only its safe asset ID is lowercase. No synthesis-only substitutions are used.
+
+| ID | Exact example sentence |
+| --- | --- |
+| fur | The cat has soft fur. |
+| curly | The girl has curly hair. |
+| purple | The grapes are purple. |
+| thursday | Thursday comes after Wednesday. |
+| hurt | I hurt my foot. |
+| turn | Turn left at the corner. |
+| church | The church has a tall tower. |
+| nurse | The nurse helps people feel better. |
+| only | There is only one apple. |
+| old | The old tree has a wide trunk. |
+
+The Microsoft Edge speech service was accessed through `edge-tts` 7.3.1; FFmpeg 6.1.1 composes and encodes the clips. Pronunciation is the word at `-25%`, 0.70 s of added PCM silence, the exact sentence at `-35%`, 0.85 s of added PCM silence, then the same word again. Spelling uses individual uppercase English letter names at `-10%`, 0.55 s of real PCM silence between letters, then 1.25 s of real PCM silence before the complete word at `-20%`.
+
+Eleven matching letter segments were reused from the validated 14 November PCM cache after checking exact text, voice, rate, sample format, trimming provenance and source/PCM/WAV hashes. Four missing letters and all thirty word/sentence segments were synthesized into private scratch storage. Shared caches were input-only. New sources are decoded to mono 24 kHz signed 16-bit PCM and trimmed only outside the first and last samples above -50 dBFS, retaining 240 leading and 480 trailing guard frames. Internal pauses remain intact. Integer counts of the actual assembled PCM define every timing entry. Each final clip is encoded once as mono 24 kHz / 96 kbps MP3 with embedded metadata stripped.
+
+All twenty delivered recordings fully decode and pass format, metadata, signal and hash checks. Independent PCM reconstruction and zero-offset waveform comparisons check every speech segment. FFmpeg `silencedetect` verifies the pronunciation and inter-letter gaps and a covering silent interval for every authored 1.25 s pre-word pause; all final whole words contain non-silent signal after their cues. Detected silence includes quiet speech edges and is not asserted to equal the inserted zeros exactly.
+
+Eighteen recordings decode to their exact authored frame count. The `purple` spelling clip has three extra quiet codec-tail frames and the `thursday` spelling clip has twenty-four; both tails peak below -90 dBFS. Independent WAV decoding and diagnostic encodings with known trailing zeros identify end-only padding, not missing samples or shifted speech. These two decodes are not sample-exact. Neither the delivered clips nor their PCM-derived cues were padded or changed to hide the difference.
+
+Only fixed vocabulary, letter names and the approved generic sentences were sent for synthesis. No personal names, learner responses or private recording were uploaded. The ten accompanying SVGs are original shape-only illustrations with Spanish meaning descriptions, no photographs and no visible English-answer labels. Technical media validation and visual SVG review do not imply human listening, browser/device integration or publication. Phonics clips belong to a separate integration task.
