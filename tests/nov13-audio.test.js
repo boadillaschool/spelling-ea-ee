@@ -101,7 +101,7 @@ test('13 November provenance retains the exact confirmed sentences and voice pro
 
 test('13 November assets and confirmed 20 November additions form the exact inventory', () => {
   const nextWeek = ['skirt', 'bird', 'first', 'birthday', 'thirsty', 'shirt', 'thirteen', 'dirty', 'said', 'one'];
-  const expected = [...retained, ...confirmed.map(({ id }) => id), ...nextWeek, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old'].map(id => `${id}.mp3`).sort();
+  const expected = [...retained, ...confirmed.map(({ id }) => id), ...nextWeek, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old', 'party', 'farmer', 'park', 'start', 'shark', 'march', 'markers', 'cards', 'father', 'mother'].map(id => `${id}.mp3`).sort();
   assert.equal(new Set(expected).size, expected.length, 'no duplicate existing asset IDs');
   for (const directory of ['en-gb-v1', 'spelling-en-gb-v1']) {
     const actual = readdirSync(new URL(`../audio/${directory}/`, import.meta.url)).sort();

@@ -138,7 +138,7 @@ test('2026-10-30 canonical IDs resolve to exact immutable local mappings with Sp
 test('2026-10-30 adds exactly the confirmed ten illustrations to the unchanged previous inventory', () => {
   const actual = readdirSync(new URL('../images/words/', import.meta.url)).sort();
   const laterIds = ['smoke', 'home', 'bone', 'phone', 'mule', 'cube', 'tune', 'wake-up', 'came', 'mistake', 'because', 'should', 'rat', 'gate', 'bed', 'beads', 'pin', 'socks', 'soak', 'skirt', 'bird', 'first', 'birthday', 'thirsty', 'shirt', 'thirteen', 'dirty', 'said', 'one'];
-  const expectedFiles = [...previousIds, ...newIds, ...laterIds, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old'].map(id => `${id}.svg`).sort();
+  const expectedFiles = [...previousIds, ...newIds, ...laterIds, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old', 'party', 'farmer', 'park', 'start', 'shark', 'march', 'markers', 'cards', 'father', 'mother'].map(id => `${id}.svg`).sort();
   const missing = expectedFiles.filter(file => !actual.includes(file));
   assert.deepEqual(missing, [], `Missing confirmed illustrations: ${missing.join(', ')}`);
   assert.deepEqual(actual, expectedFiles, 'No substitutions, unconfirmed illustrations or scratch files');

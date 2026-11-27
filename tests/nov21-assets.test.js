@@ -102,7 +102,7 @@ test('21 November adds exactly the approved British recordings and paced spellin
       assert.equal(getSpellingCueIndex(item, at), -1, `${item.id}: no highlighted letter during pre-word silence`);
     }
   }
-  const expected = [...retained, ...confirmed.map(({ id }) => id)].map(id => `${id}.mp3`).sort();
+  const expected = [...retained, ...confirmed.map(({ id }) => id), 'party', 'farmer', 'park', 'start', 'shark', 'march', 'markers', 'cards', 'father', 'mother'].map(id => `${id}.mp3`).sort();
   assert.equal(new Set(expected).size, expected.length, 'all approved IDs are new');
   for (const directory of directories) {
     assert.deepEqual(readdirSync(new URL(`../audio/${directory}/`, import.meta.url)).sort(), expected);

@@ -214,3 +214,28 @@ All twenty delivered recordings fully decode and pass format, metadata, signal a
 Eighteen recordings decode to their exact authored frame count. The `purple` spelling clip has three extra quiet codec-tail frames and the `thursday` spelling clip has twenty-four; both tails peak below -90 dBFS. Independent WAV decoding and diagnostic encodings with known trailing zeros identify end-only padding, not missing samples or shifted speech. These two decodes are not sample-exact. Neither the delivered clips nor their PCM-derived cues were padded or changed to hide the difference.
 
 Only fixed vocabulary, letter names and the approved generic sentences were sent for synthesis. No personal names, learner responses or private recording were uploaded. The ten accompanying SVGs are original shape-only illustrations with Spanish meaning descriptions, no photographs and no visible English-answer labels. Technical media validation and visual SVG review do not imply human listening, browser/device integration or publication. Phonics clips belong to a separate integration task.
+
+## Weekly audio — 27/11/2026
+
+Ten new entries add twenty recordings and ten PCM-derived spelling cue entries. The exact capitalized words and sentences below are the approved source; safe asset IDs remain lowercase. All 178 preceding whole-word/spelling MP3s, both existing source-phonics MP3s and all 89 preceding spelling entries are unchanged. This audio-only addition does not change curriculum registration, playback mappings, illustrations or application code.
+
+| ID | Exact word | Exact example sentence |
+| --- | --- | --- |
+| party | Party | The party has balloons and a cake. |
+| farmer | Farmer | The farmer grows carrots. |
+| park | Park | We play in the park. |
+| start | Start | We start the race together. |
+| shark | Shark | The shark swims in the sea. |
+| march | March | March comes after February. |
+| markers | Markers | I draw with colourful markers. |
+| cards | Cards | We make cards for our friends. |
+| father | Father | My father reads me a story. |
+| mother | Mother | My mother gives me a hug. |
+
+Stock British voice `en-GB-SoniaNeural` is synthesized with the Microsoft Edge speech service through `edge-tts` 7.3.1, then composed and encoded with FFmpeg 6.1.1. Pronunciation is the exact capitalized word at `-25%`, 0.70 s of inserted PCM silence, the exact sentence at `-35%`, 0.85 s of inserted PCM silence and the same word again. Spelling uses separate uppercase English letter names at `-10%`, 0.55 s of PCM silence between letters, then 1.25 s of PCM silence before the complete word at `-20%`. No synthesis-only substitutions are used. These are whole-word pronunciation and letter-name spelling recordings, not classroom-source phonics.
+
+Eleven matching letter-name segments were copied from the validated 14 November PCM cache after checking exact text, voice, rate, sample format, trimming provenance and source/PCM/WAV hashes. Three missing letters (C, M and P) and all thirty word/sentence segments were synthesized into isolated scratch storage. Shared caches were input-only. Sources are decoded to mono 24 kHz signed 16-bit PCM and trimmed only outside their first and last samples above -50 dBFS, retaining 240 leading and 480 trailing guard frames. Internal pauses remain intact. Integer frame counts of the actual assembled PCM define every cue. Each final clip is encoded once as mono 24 kHz / 96 kbps MP3 with embedded metadata stripped.
+
+All twenty final recordings fully decode and pass format, metadata, signal and SHA-256 checks. All twenty decodes have the exact authored PCM frame count; no codec-length exception is needed. Independent reconstruction verifies the exact source sequence and inserted gaps, and zero-offset waveform comparisons check every speech segment. FFmpeg `silencedetect` measures the pronunciation and inter-letter gaps and a silent interval covering every authored 1.25 s pre-word pause within 10 ms codec tolerance. Every final whole-word segment contains non-silent signal after its cue. Detected intervals also include quiet speech edges; their duration is not asserted to equal the inserted zeros exactly.
+
+Only the approved fixed vocabulary, English letter names and generic sentences were sent for synthesis; no personal names, learner responses or private recordings were uploaded. Technical checks establish playable assets, source provenance and measured silence, not human listening, browser/device integration or publication. Curriculum registration and existing exact-inventory tests remain the integrator's responsibility.

@@ -80,7 +80,7 @@ test('30 October audio contains every confirmed clip, PCM-derived cue and exact 
   }
   for (const directory of ['en-gb-v1', 'spelling-en-gb-v1']) {
     const actual = readdirSync(new URL(`../audio/${directory}/`, import.meta.url)).filter(name => name.endsWith('.mp3')).sort();
-    const expected = [...retained, ...confirmed.map(([id]) => id), ...later, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old'].map(id => `${id}.mp3`).sort();
+    const expected = [...retained, ...confirmed.map(([id]) => id), ...later, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old', 'party', 'farmer', 'park', 'start', 'shark', 'march', 'markers', 'cards', 'father', 'mother'].map(id => `${id}.mp3`).sort();
     assert.deepEqual(actual, expected, `${directory}: retained plus new inventory only`);
   }
 });
