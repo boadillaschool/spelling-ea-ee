@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Una balanza pesa unas manzanas</title>
+  <desc id="descripcion">Balanza: dos platos cuelgan de una barra horizontal. Dos manzanas están en el plato izquierdo y unas pesas metálicas en el derecho para comparar su peso.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="balanza">
+      <path d="M150 76H170V163H150Z" fill="#6896B7"/>
+      <path d="M127 166Q160 152 193 166L204 180H116Z" fill="#146B63"/>
+      <path d="M151 62L160 44L169 62Z" fill="#F2C14E"/>
+      <path d="M69 68H251" fill="none" stroke="#526272" stroke-width="7"/>
+      <circle cx="160" cy="68" r="9" fill="#F2C14E"/>
+      <path d="M83 69L48 132M83 69L118 132M237 69L202 132M237 69L272 132" fill="none" stroke="#526272" stroke-width="2"/>
+      <ellipse cx="83" cy="133" rx="38" ry="9" fill="#D8D1C4"/>
+      <ellipse cx="237" cy="133" rx="38" ry="9" fill="#D8D1C4"/>
+      <g id="manzanas">
+        <path d="M67 112Q55 106 54 119Q54 132 66 133Q78 133 80 120Q79 108 67 112Z" fill="#C8553D"/>
+        <path d="M68 113L70 104M70 108Q77 100 82 106Q77 112 70 108" fill="#7CAD96"/>
+        <path d="M97 112Q85 106 84 119Q84 132 96 133Q108 133 110 120Q109 108 97 112Z" fill="#C8553D"/>
+        <path d="M98 112L97 104M98 108Q104 99 111 105Q107 112 98 108" fill="#7CAD96"/>
+      </g>
+      <g id="pesas">
+        <path d="M212 112H230L235 132H207Z" fill="#526272"/>
+        <path d="M217 112V108Q221 104 225 108V112" fill="none"/>
+        <path d="M242 118H255L259 132H238Z" fill="#6896B7"/>
+        <path d="M246 118V114Q249 111 252 114V118" fill="none"/>
+      </g>
+      <path d="M45 133Q83 151 121 133Q114 157 83 157Q52 157 45 133ZM199 133Q237 151 275 133Q268 157 237 157Q206 157 199 133Z" fill="#CFE3EC"/>
+    </g>
+  </g>
+</svg>

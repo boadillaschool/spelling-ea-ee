@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">El domingo al final de la semana</title>
+  <desc id="descripcion">Domingo: un calendario semanal empieza en lunes y tiene siete columnas. Las dos últimas forman el fin de semana. La séptima columna está rodeada y una flecha llega desde el sábado al domingo.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="semana">
+      <rect x="27" y="38" width="266" height="135" rx="12" fill="#FBF7EE"/>
+      <path d="M27 67V50Q27 38 39 38H281Q293 38 293 50V67Z" fill="#146B63"/>
+      <path d="M78 26V48M242 26V48" fill="none" stroke-width="7"/>
+      <g id="fin-de-semana">
+        <path d="M217 68H291V160Q291 171 281 171H217Z" fill="#CFE3EC" stroke="none"/>
+        <path d="M221 180V185H289V180" fill="none" stroke="#146B63" stroke-width="3"/>
+      </g>
+      <path d="M65 68V172M103 68V172M141 68V172M179 68V172M217 68V172M255 68V172M28 108H292M28 142H292" fill="none" stroke="#D8D1C4" stroke-width="1.8"/>
+      <rect id="domingo-destacado" x="259" y="72" width="30" height="95" rx="12" fill="#F2C14E" stroke-width="2.8"/>
+      <circle id="dia-1" cx="46" cy="88" r="6" fill="#7CAD96"/>
+      <circle id="dia-2" cx="84" cy="88" r="6" fill="#7CAD96"/>
+      <circle id="dia-3" cx="122" cy="88" r="6" fill="#7CAD96"/>
+      <circle id="dia-4" cx="160" cy="88" r="6" fill="#7CAD96"/>
+      <circle id="dia-5" cx="198" cy="88" r="6" fill="#7CAD96"/>
+      <circle id="dia-6" cx="236" cy="88" r="6" fill="#FBF7EE"/>
+      <circle id="dia-7" cx="274" cy="88" r="10" fill="#FBF7EE"/>
+      <path d="M230 125H274M267 118L274 125L267 132" fill="none" stroke="#146B63" stroke-width="3.5"/>
+      <path d="M231 157Q236 148 241 157M236 147V145" fill="none" stroke="#146B63" stroke-width="2"/>
+      <circle cx="274" cy="154" r="5" fill="#FBF7EE"/>
+      <path d="M274 144V142M274 164V166M264 154H262M284 154H286" fill="none" stroke="#146B63" stroke-width="1.8"/>
+    </g>
+  </g>
+</svg>

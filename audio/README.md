@@ -239,3 +239,29 @@ Eleven matching letter-name segments were copied from the validated 14 November 
 All twenty final recordings fully decode and pass format, metadata, signal and SHA-256 checks. All twenty decodes have the exact authored PCM frame count; no codec-length exception is needed. Independent reconstruction verifies the exact source sequence and inserted gaps, and zero-offset waveform comparisons check every speech segment. FFmpeg `silencedetect` measures the pronunciation and inter-letter gaps and a silent interval covering every authored 1.25 s pre-word pause within 10 ms codec tolerance. Every final whole-word segment contains non-silent signal after its cue. Detected intervals also include quiet speech edges; their duration is not asserted to equal the inserted zeros exactly.
 
 Only the approved fixed vocabulary, English letter names and generic sentences were sent for synthesis; no personal names, learner responses or private recordings were uploaded. Technical checks establish playable assets, source provenance and measured silence, not human listening, browser/device integration or publication. Curriculum registration and existing exact-inventory tests remain the integrator's responsibility.
+
+## Weekly audio — 08/12/2026
+
+Eleven new IDs add twenty-two recordings and eleven PCM-derived spelling cue entries. The exact ordered new words and example sentences below are the approved source. The existing **only** recordings and cues are reused without regeneration; all 198 preceding whole-word/spelling MP3s, both source-phonics MP3s and all 99 preceding spelling entries remain unchanged. **Sunday** retains its capital letter while its asset ID is lowercase. This audio-only addition does not change curriculum registration, playback mappings, illustrations or application code.
+
+| ID | Exact word | Exact example sentence |
+| --- | --- | --- |
+| tail | tail | The dog wags its tail. |
+| tray | tray | The cups are on the tray. |
+| scales | scales | The scales show how much the apples weigh. |
+| chain | chain | The bike has a metal chain. |
+| clay | clay | I make a pot with clay. |
+| space | space | The rocket flies into space. |
+| waist | waist | The belt goes around my waist. |
+| hay | hay | The horse eats hay. |
+| skateboard | skateboard | I ride my skateboard in the park. |
+| sunday | Sunday | Sunday comes after Saturday. |
+| once | once | I knocked on the door once. |
+
+Stock British voice `en-GB-SoniaNeural` is synthesized with the Microsoft Edge speech service through `edge-tts` 7.4.2, then composed and encoded with FFmpeg 6.1.1. Pronunciation is the exact word at `-25%`, 0.70 s of inserted PCM silence, the exact sentence at `-35%`, 0.85 s of inserted PCM silence and the same word again. Spelling uses separate uppercase English letter names at `-10%`, 0.55 s of PCM silence between letters, then 1.25 s of PCM silence before the complete word at `-20%`. No synthesis-only substitutions are used. These are whole-word pronunciation and letter-name spelling recordings, not classroom-source phonics.
+
+Thirteen matching letter-name segments were copied from the validated 14 November PCM cache after checking exact text, voice, rate, sample format, trimming provenance and source/PCM/WAV hashes. Five missing letters (C, L, P, U and W) and all thirty-three word/sentence segments were synthesized into isolated scratch storage. Shared caches were input-only. Sources are decoded to mono 24 kHz signed 16-bit PCM and trimmed only outside their first and last samples above -50 dBFS, retaining 240 leading and 480 trailing guard frames. Internal pauses remain intact. Integer frame counts of the actual assembled PCM define every cue. Each final clip is encoded once as mono 24 kHz / 96 kbps MP3 with embedded metadata stripped.
+
+All twenty-two final recordings fully decode and pass format, metadata, signal and SHA-256 checks. All twenty-two decodes have the exact authored PCM frame count; no codec-length exception is needed. Independent reconstruction verifies the requested word/sentence/word and letter/final-word sequences and exact inserted gaps. Zero-offset waveform comparisons check every speech segment. FFmpeg `silencedetect` measures the pronunciation and inter-letter gaps and a silent interval covering every authored 1.25 s pre-word pause within 10 ms codec tolerance. Every final whole-word segment contains non-silent signal after its cue. Detected intervals also include quiet speech edges; their duration is not asserted to equal the inserted zeros exactly.
+
+Only the approved fixed vocabulary, English letter names and generic sentences were sent for synthesis; no personal names, learner responses or private recordings were uploaded. Technical checks establish playable assets, source provenance and measured silence, not human listening, browser/device integration or publication. Curriculum registration and existing exact-inventory tests remain the integrator's responsibility.

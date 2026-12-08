@@ -11,7 +11,7 @@ const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 // This is a contract for our own static artwork, not a general SVG sanitizer.
 // Meaning and anatomical/spatial accuracy also need visual review.
-for (const { id } of WORDS) {
+for (const { id, word } of WORDS) {
   test(`${id} has a self-contained, unlabelled 320 × 200 illustration`, () => {
     const file = new URL(`../images/words/${id}.svg`, import.meta.url);
     assert.ok(existsSync(file), `Missing illustration: images/words/${id}.svg`);
@@ -35,10 +35,10 @@ for (const { id } of WORDS) {
 
     const metadata = [...svg.matchAll(/<(?:title|desc)(?:\s[^>]*)?>([^<>]*)<\/(?:title|desc)>/g)]
       .map((match) => match[1]).join(' ');
-    for (const { word } of WORDS) {
-      assert.doesNotMatch(metadata, new RegExp(`\\b${escapeRegExp(word)}\\b`, 'i'),
-        'Spanish metadata must not reveal an English answer');
-    }
+    // Guard the answer for this picture. Spanish «hay» in another picture's
+    // description is ordinary Spanish, not a leak of that picture's answer.
+    assert.doesNotMatch(metadata, new RegExp(`\\b${escapeRegExp(word)}\\b`, 'i'),
+      'Spanish metadata must not reveal this illustration’s English answer');
     const visibleText = svg
       .replace(/<(title|desc)(?:\s[^>]*)?>[^<>]*<\/\1>/g, '')
       .replace(/<[^>]*>/g, '').trim();

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">La cadena metálica de una bicicleta</title>
+  <desc id="descripcion">Cadena: una bicicleta tiene una cadena entre el pedal y la rueda trasera. Una ampliación muestra sus eslabones metálicos unidos por pasadores alrededor de dos ruedas dentadas.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="bicicleta">
+      <circle cx="55" cy="66" r="30" fill="#FBF7EE" stroke-width="3"/>
+      <circle cx="161" cy="66" r="30" fill="#FBF7EE" stroke-width="3"/>
+      <path d="M55 39V93M28 66H82M161 39V93M134 66H188" fill="none" stroke="#6896B7" stroke-width="1.5"/>
+      <path d="M55 66L83 30L110 66ZM83 30H143L110 66M143 30L161 66" fill="none" stroke="#146B63" stroke-width="4"/>
+      <path d="M83 30L80 20M71 20H90M143 30L139 16H157" fill="none" stroke-width="3.5"/>
+      <path d="M55 60L108 57A9 9 0 0 1 109 75L55 72A6 6 0 0 1 55 60Z" fill="none" stroke="#526272" stroke-width="3"/>
+      <circle cx="110" cy="66" r="8" fill="#CFE3EC"/>
+      <path d="M110 66L121 78H128" fill="none" stroke-width="3"/>
+    </g>
+    <path d="M77 77L105 111" fill="none" stroke="#B5864F" stroke-width="2"/>
+    <circle cx="76" cy="69" r="17" fill="none" stroke="#F2C14E" stroke-width="3"/>
+    <g id="ampliacion-cadena">
+      <rect x="82" y="103" width="215" height="84" rx="23" fill="#FBF7EE" stroke="#F2C14E" stroke-width="3"/>
+      <circle cx="116" cy="145" r="16" fill="#CFE3EC" stroke="#526272" stroke-width="5" stroke-dasharray="3 4"/>
+      <circle cx="249" cy="145" r="27" fill="#CFE3EC" stroke="#526272" stroke-width="5" stroke-dasharray="4 5"/>
+      <circle cx="116" cy="145" r="5" fill="#526272"/>
+      <circle cx="249" cy="145" r="9" fill="#FBF7EE"/>
+      <path d="M116 125L246 114A31 31 0 0 1 246 176L116 165A20 20 0 0 1 116 125Z" fill="none" stroke="#526272" stroke-width="8"/>
+      <path d="M116 125L246 114A31 31 0 0 1 246 176L116 165A20 20 0 0 1 116 125Z" fill="none" stroke="#D8D1C4" stroke-width="4"/>
+      <g id="eslabones" fill="#FBF7EE" stroke="#17324D" stroke-width="1.8">
+        <circle cx="117" cy="125" r="2.8"/><circle cx="133" cy="123.5" r="2.8"/>
+        <circle cx="149" cy="122" r="2.8"/><circle cx="165" cy="120.5" r="2.8"/>
+        <circle cx="181" cy="119.5" r="2.8"/><circle cx="197" cy="118" r="2.8"/>
+        <circle cx="213" cy="116.7" r="2.8"/><circle cx="229" cy="115.5" r="2.8"/>
+        <circle cx="247" cy="114" r="2.8"/><circle cx="263" cy="120" r="2.8"/>
+        <circle cx="274" cy="132" r="2.8"/><circle cx="277" cy="147" r="2.8"/>
+        <circle cx="271" cy="162" r="2.8"/><circle cx="259" cy="172" r="2.8"/>
+        <circle cx="243" cy="176" r="2.8"/><circle cx="227" cy="174.5" r="2.8"/>
+        <circle cx="211" cy="173" r="2.8"/><circle cx="195" cy="172" r="2.8"/>
+        <circle cx="179" cy="170.5" r="2.8"/><circle cx="163" cy="169" r="2.8"/>
+        <circle cx="147" cy="168" r="2.8"/><circle cx="131" cy="166.5" r="2.8"/>
+        <circle cx="115" cy="165" r="2.8"/><circle cx="101" cy="158" r="2.8"/>
+        <circle cx="96" cy="144" r="2.8"/><circle cx="102" cy="131" r="2.8"/>
+      </g>
+      <path d="M249 145L266 156H280" fill="none" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>

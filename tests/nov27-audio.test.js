@@ -19,6 +19,7 @@ const confirmed = [
 ];
 const retained = ['alphabet', 'beads', 'because', 'bed', 'between', 'bike', 'bird', 'birthday', 'bone', 'came', 'cheese', 'chess', 'child', 'chops', 'church', 'cried', 'cube', 'curly', 'dirty', 'dolphin', 'dry', 'easy', 'elephant', 'family', 'fire', 'first', 'five', 'fly', 'friends', 'frighten', 'fur', 'gate', 'heel', 'home', 'hurt', 'jeans', 'kite', 'lied', 'light', 'line', 'meat', 'mice', 'mistake', 'mule', 'night', 'nine', 'nurse', 'old', 'one', 'only', 'peanuts', 'people', 'pharmacy', 'phone', 'photograph', 'pin', 'pine', 'purple', 'rat', 'reach', 'read', 'rice', 'said', 'shells', 'shirt', 'shoes', 'shops', 'shorts', 'should', 'skirt', 'sky', 'slide', 'smoke', 'soak', 'socks', 'street', 'sweets', 'telephone', 'thirsty', 'thirteen', 'thursday', 'tied-up', 'tights', 'trophy', 'tune', 'turn', 'wake-up', 'you', 'your'];
 const directories = ['en-gb-v1', 'spelling-en-gb-v1'];
+const laterIds = ['tail', 'tray', 'scales', 'chain', 'clay', 'space', 'waist', 'hay', 'skateboard', 'sunday', 'once'];
 
 // One end-to-end audio asset contract; real decoding is independently checked by FFmpeg.
 test('27 November adds only the approved British recordings, paced spelling and additive provenance', () => {
@@ -51,7 +52,7 @@ test('27 November adds only the approved British recordings, paced spelling and 
       assert.equal(getSpellingCueIndex(item, at), -1, `${item.id}: no highlighted letter during pre-word silence`);
     }
   }
-  const expected = [...retained, ...confirmed.map(({ id }) => id)].map(id => `${id}.mp3`).sort();
+  const expected = [...retained, ...confirmed.map(({ id }) => id), ...laterIds].map(id => `${id}.mp3`).sort();
   assert.equal(new Set(expected).size, expected.length, 'all approved IDs are new');
   for (const directory of directories) {
     assert.deepEqual(readdirSync(new URL(`../audio/${directory}/`, import.meta.url)).sort(), expected);
@@ -63,7 +64,7 @@ test('27 November adds only the approved British recordings, paced spelling and 
   assert.equal(hash.digest('hex'), '240e1e06d7b6b8b930a6637b8f5d78363962d75dec83b8d075203f596bd83d68', 'all 178 preceding word MP3s are byte-identical');
 
   const timingSource = readFileSync(new URL('../spelling-timings.js', import.meta.url), 'utf8');
-  const newIds = new Set(confirmed.map(({ id }) => id));
+  const newIds = new Set([...confirmed.map(({ id }) => id), ...laterIds]);
   const restored = timingSource.split('\n').filter(line => !newIds.has(line.match(/^  "([a-z]+)": Object\.freeze\(/)?.[1])).join('\n');
   assert.equal(createHash('sha256').update(restored).digest('hex'), 'fcf29c07863bab2488a0bed660b092fc01c0605320127600ed39e18e0a0512ed', 'previous cues and timing code are byte-identical');
 

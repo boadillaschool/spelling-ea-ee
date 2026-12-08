@@ -108,6 +108,17 @@ const CUES = Object.freeze({
   "dirty": Object.freeze({ letters: Object.freeze([0.0, 0.9849583333333334, 1.9742916666666666, 2.998666666666667, 3.980166666666667]), lastLetterEndAt: 4.492625, pauseBeforeWord: 1.25, wordAt: 5.742625 }),
   "said": Object.freeze({ letters: Object.freeze([0.0, 1.010375, 1.9784583333333334, 2.967791666666667]), lastLetterEndAt: 3.40275, pauseBeforeWord: 1.25, wordAt: 4.65275 }),
   "one": Object.freeze({ letters: Object.freeze([0.0, 1.0017083333333334, 1.9499583333333332]), lastLetterEndAt: 2.35775, pauseBeforeWord: 1.25, wordAt: 3.60775 }),
+  "tail": Object.freeze({ letters: Object.freeze([0.0, 0.9815, 1.9495833333333332, 2.9389166666666666]), lastLetterEndAt: 3.336333333333333, pauseBeforeWord: 1.25, wordAt: 4.586333333333333 }),
+  "tray": Object.freeze({ letters: Object.freeze([0.0, 0.9815, 2.005875, 2.9739583333333335]), lastLetterEndAt: 3.4864166666666665, pauseBeforeWord: 1.25, wordAt: 4.736416666666667 }),
+  "scales": Object.freeze({ letters: Object.freeze([0.0, 1.010375, 2.0796666666666668, 3.04775, 3.9951666666666665, 4.952958333333333]), lastLetterEndAt: 5.413333333333333, pauseBeforeWord: 1.25, wordAt: 6.663333333333333 }),
+  "chain": Object.freeze({ letters: Object.freeze([0.0, 1.0692916666666668, 2.1075416666666666, 3.075625, 4.064958333333333]), lastLetterEndAt: 4.463208333333333, pauseBeforeWord: 1.25, wordAt: 5.713208333333333 }),
+  "clay": Object.freeze({ letters: Object.freeze([0.0, 1.0692916666666668, 2.0167083333333333, 2.9847916666666667]), lastLetterEndAt: 3.49725, pauseBeforeWord: 1.25, wordAt: 4.74725 }),
+  "space": Object.freeze({ letters: Object.freeze([0.0, 1.010375, 1.9840833333333334, 2.952166666666667, 4.021458333333333]), lastLetterEndAt: 4.42925, pauseBeforeWord: 1.25, wordAt: 5.67925 }),
+  "waist": Object.freeze({ letters: Object.freeze([0.0, 1.257125, 2.2252083333333332, 3.214541666666667, 4.224916666666667]), lastLetterEndAt: 4.656416666666667, pauseBeforeWord: 1.25, wordAt: 5.906416666666667 }),
+  "hay": Object.freeze({ letters: Object.freeze([0.0, 1.03825, 2.0063333333333335]), lastLetterEndAt: 2.5187916666666665, pauseBeforeWord: 1.25, wordAt: 3.7687916666666665 }),
+  "skateboard": Object.freeze({ letters: Object.freeze([0.0, 1.010375, 2.0077083333333334, 2.975791666666667, 3.957291666666667, 4.9150833333333335, 5.886416666666666, 6.888125, 7.856208333333333, 8.880583333333334]), lastLetterEndAt: 9.315541666666666, pauseBeforeWord: 1.25, wordAt: 10.565541666666666 }),
+  "sunday": Object.freeze({ letters: Object.freeze([0.0, 1.010375, 1.995875, 2.944125, 3.9290833333333333, 4.897166666666666]), lastLetterEndAt: 5.409625, pauseBeforeWord: 1.25, wordAt: 6.659625 }),
+  "once": Object.freeze({ letters: Object.freeze([0.0, 1.0017083333333334, 1.9499583333333332, 3.01925]), lastLetterEndAt: 3.4270416666666668, pauseBeforeWord: 1.25, wordAt: 4.677041666666667 }),
 });
 
 export function getSpellingCues(item) {

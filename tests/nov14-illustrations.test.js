@@ -140,7 +140,7 @@ test('new routes are allowlisted IDs, not arbitrary paths or coerced user input'
 
 test('only the ten confirmed assets extend the prior 69 SVG inventory', () => {
   const actual = readdirSync(new URL('../images/words/', import.meta.url)).sort();
-  assert.deepEqual(actual, [...previousIds, ...newIds, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old', 'party', 'farmer', 'park', 'start', 'shark', 'march', 'markers', 'cards', 'father', 'mother'].map(id => `${id}.svg`).sort());
+  assert.deepEqual(actual, [...previousIds, ...newIds, 'fur', 'curly', 'purple', 'thursday', 'hurt', 'turn', 'church', 'nurse', 'only', 'old', 'party', 'farmer', 'park', 'start', 'shark', 'march', 'markers', 'cards', 'father', 'mother', 'tail', 'tray', 'scales', 'chain', 'clay', 'space', 'waist', 'hay', 'skateboard', 'sunday', 'once'].map(id => `${id}.svg`).sort());
 });
 
 test('thirteen is exactly 13 separate five-pointed stars in rows of 5, 5 and 3', () => {

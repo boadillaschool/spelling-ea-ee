@@ -99,6 +99,17 @@ const illustrations = new Map([
   ['cards', 'Tarjetas: tres tarjetas de papel doblado tienen dibujos de un sol, una flor y un corazón, sin palabras escritas.'],
   ['father', 'Padre: un padre y su hijo están sentados juntos mirando el libro abierto que él les lee.'],
   ['mother', 'Madre: una madre rodea con los brazos a su hija, que se acerca para abrazarla.'],
+  ['tail', 'Cola: un perro marrón mueve su cola larga y curvada; un círculo y una flecha señalan esa parte de su cuerpo.'],
+  ['tray', 'Bandeja: una bandeja ancha con borde elevado y dos asas sostiene dos tazas.'],
+  ['scales', 'Balanza: dos platos cuelgan de una barra horizontal; dos manzanas en el izquierdo se comparan con pesas metálicas en el derecho.'],
+  ['chain', 'Cadena: una bicicleta lleva una cadena metálica entre el pedal y la rueda trasera; una ampliación muestra sus eslabones y pasadores.'],
+  ['clay', 'Arcilla: dos manos modelan una vasija de barro húmedo sobre una base redonda, junto a un pequeño bloque de arcilla.'],
+  ['space', 'Espacio exterior: un cohete vuela entre estrellas y planetas sobre un cielo oscuro.'],
+  ['waist', 'Cintura: un cinturón rodea la parte central del cuerpo de una persona vestida con camiseta y pantalón; un óvalo y una flecha señalan la cintura.'],
+  ['hay', 'Heno: un caballo inclina la cabeza y come de un montón de hierba seca con tallos amarillos.'],
+  ['skateboard', 'Monopatín: una tabla alargada de extremos curvados se apoya en dos ejes metálicos y cuatro ruedas pequeñas visibles, sin manillar.'],
+  ['sunday', 'Domingo: un calendario de siete columnas empieza en lunes; las dos últimas forman el fin de semana. La séptima está rodeada y una flecha llega desde el sábado.'],
+  ['once', 'Una vez: una mano da un único golpe en una puerta; el símbolo de una repetición indica que se hace una sola vez.'],
 ].map(([id, alt]) => [id, Object.freeze({ src: `./images/words/${id}.svg`, alt })]));
 
 export function getWordIllustration(id) {

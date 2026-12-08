@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Un solo golpe en la puerta</title>
+  <desc id="descripcion">Una vez: una mano llama a la puerta con un único golpe. Un símbolo con el número uno y una marca de repetición indica que se hace una sola vez, sin repetir.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="puerta">
+      <path d="M163 181V32H278V181" fill="#F1D4A2"/>
+      <path d="M174 43H267V181H174Z" fill="#7CAD96"/>
+      <rect x="186" y="54" width="69" height="52" rx="3" fill="#CFE3EC"/>
+      <rect x="186" y="126" width="69" height="43" rx="3" fill="#146B63"/>
+      <circle cx="250" cy="116" r="4" fill="#F2C14E"/>
+      <path d="M153 182H287" fill="none" stroke-width="3"/>
+    </g>
+    <g id="mano">
+      <path d="M42 136L84 115L100 142L58 164Z" fill="#477DA6"/>
+      <path d="M85 116L110 105L117 90Q120 84 125 87L132 91L140 85Q145 81 149 86L157 96Q162 102 157 108L144 119L138 135Q132 143 119 139L100 143Z" fill="#E5B18A"/>
+      <path d="M127 95L137 106L146 102M118 106L126 116L137 113M111 117L118 125L129 123" fill="none" stroke-width="1.8"/>
+      <path d="M87 119L98 138" fill="none" stroke="#CFE3EC" stroke-width="3"/>
+    </g>
+    <path id="golpe-unico" d="M167 83L171 91L180 89L176 98L182 104L172 105L169 114L164 106L155 108L159 99L153 93L163 92Z" fill="#F2C14E"/>
+    <g id="marca-unica">
+      <circle cx="72" cy="58" r="27" fill="#FBF7EE" stroke="#146B63" stroke-width="3"/>
+      <path d="M55 53L62 47V68M55 68H69M77 54L87 64M87 54L77 64" fill="none" stroke="#146B63" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>

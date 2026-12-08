@@ -121,3 +121,33 @@ los IDs autorizados resuelven a rutas locales y que «tú» y «tu» no se confu
 La claridad de cada significado requiere además revisión visual. En particular,
 «fácil» es una idea abstracta: el puzle es un ejemplo, no sustituye la pista verbal.
 Las láminas de revisión y los registros de pruebas se mantienen fuera del repositorio.
+
+## Lista añadida el 08/12/2026
+
+Se añaden once dibujos vectoriales originales, trazados expresamente con
+asistencia de IA y sin materiales de terceros, fotografías, fuentes ni servicios
+externos. Mantienen el marco 320 × 200, los contornos redondeados, la paleta
+común y los metadatos en español. No contienen la respuesta inglesa escrita.
+El recurso `only.svg` y su descripción se reutilizan sin cambios. No se modifica
+la licencia ni la procedencia de los recursos anteriores.
+
+| Archivo en `words/` | Significado representado |
+| --- | --- |
+| `tail.svg` | Cola de un perro, localizada con círculo y flecha. |
+| `tray.svg` | Dos tazas apoyadas sobre una bandeja con asas. |
+| `scales.svg` | Balanza de dos platos que compara manzanas con pesas, no escamas. |
+| `chain.svg` | Cadena de bicicleta y ampliación de sus eslabones metálicos. |
+| `clay.svg` | Dos manos modelan una vasija con arcilla húmeda. |
+| `space.svg` | Cohete entre estrellas y planetas en el espacio exterior. |
+| `waist.svg` | Cintura de una persona completamente vestida, señalada alrededor de su cinturón. |
+| `hay.svg` | Caballo comiendo un montón de hierba seca. |
+| `skateboard.svg` | Monopatín con tabla, dos ejes y cuatro ruedas visibles. |
+| `sunday.svg` | Último día de un calendario semanal que empieza en lunes; fin de semana diferenciado y flecha desde el sábado. |
+| `once.svg` | Una mano da un solo golpe en una puerta; un símbolo vectorial de una repetición refuerza «una vez». |
+
+Los días de la semana y la frecuencia de una acción necesitan también la pista
+verbal en español: las imágenes apoyan el significado, no sustituyen esa
+explicación. El calendario no representa una fecha de examen. Las figuras son
+ficticias y no se emplean datos del alumnado. La prueba específica independiente
+del registro de lecciones es `node --test tests/dec08-illustrations.test.js`.
+La validación XML y la revisión visual se guardan fuera del árbol público.

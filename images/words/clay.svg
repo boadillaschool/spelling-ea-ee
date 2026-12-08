@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Modelar una vasija con arcilla</title>
+  <desc id="descripcion">Arcilla: dos manos dan forma a una vasija de barro húmedo sobre una base redonda. Al lado queda un pequeño bloque de arcilla sin modelar.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="162" cy="173" rx="101" ry="14" fill="#D8D1C4"/>
+    <path d="M62 164H262V174Q163 196 62 174Z" fill="#B5864F"/>
+    <ellipse cx="162" cy="164" rx="100" ry="17" fill="#F1D4A2"/>
+    <path id="arcilla" d="M47 164Q42 150 56 142Q70 137 83 149L89 164Q70 178 47 164Z" fill="#BE805C"/>
+    <path d="M54 151Q63 147 73 153M61 159L70 163" fill="none" stroke="#594235" stroke-width="1.8"/>
+    <g id="vasija">
+      <path d="M130 72Q134 95 120 118Q107 141 127 158Q160 173 193 158Q213 141 200 118Q186 95 190 72Z" fill="#BE805C"/>
+      <ellipse cx="160" cy="72" rx="30" ry="11" fill="#F1D4A2"/>
+      <ellipse cx="160" cy="73" rx="21" ry="5" fill="#594235"/>
+      <path d="M133 100Q160 109 187 100M123 120Q160 133 197 120M122 143Q160 156 198 143" fill="none" stroke="#B5864F" stroke-width="3"/>
+    </g>
+    <g id="manos">
+      <path d="M42 96L77 107L69 133L35 124Z" fill="#146B63"/>
+      <path d="M278 96L243 107L251 133L285 124Z" fill="#146B63"/>
+      <path d="M76 109L98 117L110 109L119 91Q122 84 127 88Q132 91 128 100L121 119L126 126Q128 134 121 140Q115 145 105 141L95 133L70 128Z" fill="#E5B18A"/>
+      <path d="M244 109L222 117L210 109L201 91Q198 84 193 88Q188 91 192 100L199 119L194 126Q192 134 199 140Q205 145 215 141L225 133L250 128Z" fill="#E5B18A"/>
+      <path d="M109 118L117 126M104 125L113 134M211 118L203 126M216 125L207 134" fill="none" stroke-width="1.8"/>
+    </g>
+  </g>
+</svg>

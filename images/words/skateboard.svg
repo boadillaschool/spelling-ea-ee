@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Un monopatín de cuatro ruedas</title>
+  <desc id="descripcion">Monopatín: una tabla alargada con los extremos curvados se apoya en dos ejes metálicos y cuatro ruedas pequeñas visibles, dos en cada eje. No tiene manillar.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="165" cy="166" rx="112" ry="12" fill="#CFE3EC" stroke="none"/>
+    <g fill="none" stroke="#526272" stroke-width="7">
+      <path d="M96 113L102 125L86 125L114 148"/>
+      <path d="M225 85L231 98L215 98L244 122"/>
+    </g>
+    <g id="rueda-1">
+      <ellipse cx="83" cy="126" rx="10" ry="13" fill="#F2C14E"/>
+      <ellipse cx="83" cy="126" rx="3" ry="5" fill="#526272" stroke="none"/>
+    </g>
+    <g id="rueda-2">
+      <ellipse cx="115" cy="149" rx="10" ry="13" fill="#F2C14E"/>
+      <ellipse cx="115" cy="149" rx="3" ry="5" fill="#526272" stroke="none"/>
+    </g>
+    <g id="rueda-3">
+      <ellipse cx="212" cy="99" rx="10" ry="13" fill="#F2C14E"/>
+      <ellipse cx="212" cy="99" rx="3" ry="5" fill="#526272" stroke="none"/>
+    </g>
+    <g id="rueda-4">
+      <ellipse cx="246" cy="123" rx="10" ry="13" fill="#F2C14E"/>
+      <ellipse cx="246" cy="123" rx="3" ry="5" fill="#526272" stroke="none"/>
+    </g>
+    <g id="tabla">
+      <path d="M42 95Q37 85 49 81L238 48Q258 46 274 64L279 73Q282 83 268 88L87 125Q59 127 42 106Z" fill="#F1D4A2"/>
+      <path d="M42 95Q37 85 49 81L238 48Q258 46 274 64Q283 73 268 78L87 115Q59 117 42 95Z" fill="#146B63"/>
+      <path d="M64 86L242 55Q252 55 264 65L82 104Q72 105 60 96Z" fill="#7CAD96" stroke="none"/>
+      <path d="M134 73L154 68L182 92L162 96Z" fill="#F2C14E" stroke="none"/>
+      <g fill="#17324D" stroke="none">
+        <circle cx="78" cy="85" r="2"/><circle cx="84" cy="84" r="2"/>
+        <circle cx="90" cy="98" r="2"/><circle cx="96" cy="97" r="2"/>
+        <circle cx="221" cy="59" r="2"/><circle cx="227" cy="58" r="2"/>
+        <circle cx="233" cy="72" r="2"/><circle cx="239" cy="71" r="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

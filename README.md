@@ -16,6 +16,8 @@ A small, static, mobile-first spelling app. The front page lets families choose 
 
 - **20 November 2026 — ir:** `skirt`, `bird`, `first`, `birthday`, `thirsty`, `shirt`, `thirteen`, `dirty`, `said`, `one`. The eight `ir` words highlight that pair; `said` and `one` are special words with no pattern-choice step.
 
+- **Added 8 December 2026 — ai / ay / a…e:** `tail`, `tray`, `scales`, `chain`, `clay`, `space`, `waist`, `hay`, `skateboard`, `Sunday`, `only`, `once`. These twelve items retain the supplied order and capital S in `Sunday`. The addition date is not an assessment date. In `scales` and `skateboard`, only the separated `a` and `e` are highlighted; the plural or compound ending stays unmarked. `only` reuses its existing media with separate progress, and `once` is a special word. Open `?list=2026-12-08`.
+
 ## Public address and publication
 
 **https://boadillaschool.github.io/spelling/** is the stable public address for every weekly list.
@@ -68,14 +70,14 @@ The interface is in Spanish (aimed at 2º de Primaria); the audio is British Eng
 - Local progress distinguishes new, learning, due and secure words. A word becomes secure only after clean recall on separate days; a later due date or any miss returns it to review.
 - Existing version-1 local progress is sanitized and migrated conservatively: historical aggregates can seed learning, but never secure mastery.
 
-## Choose from the ten-word list
+## Choose from the current list
 
-- The home screen leads with **Practica tus 10 palabras** and the complete, unchanged vocabulary list.
-- All ten native checkboxes are selected on arrival. Tap a word, **Marcar todas**, or **Quitar todas** to choose a smaller set.
+- The home screen shows the current list’s word count and complete, unchanged vocabulary.
+- All native checkboxes are selected on arrival. Tap a word, **Marcar todas**, or **Quitar todas** to choose a smaller set.
 - A live counter and the main practice button show the exact selection size. With no words selected, practice is disabled and explains what to do.
 - Both home practice buttons use only the checked words, once each, keeping the existing review priority. The list is hidden during spelling practice.
-- The choice survives returning home in the same page session; reloading starts with all ten again. Changing the selection writes nothing to storage.
-- **Aprender** and **Simulacro** still cover all ten words. The daily mission is a secondary, explicitly optional suggestion with its own clearly labeled subset.
+- The choice survives returning home in the same page session; reloading starts with all words selected again. Changing the selection writes nothing to storage.
+- **Aprender** and **Simulacro** cover every word in the current list. The daily mission is a secondary, explicitly optional suggestion with its own clearly labeled subset.
 
 ## Meaning illustrations
 
@@ -90,10 +92,10 @@ The interface is in Spanish (aimed at 2º de Primaria); the audio is British Eng
 ## Modes
 
 - **Aprender**: active recall. Hear the word, reveal the spelling with the current lesson pattern highlighted, identify the family (except the special words `people`, `you` and `your`), hide it, then type it once.
-- **Practicar**: select from the ten-word list, then type each chosen word you hear. After a first mistake you can retry; after a second one the spelling is revealed, hidden again, and must be typed correctly once. A miss returns later in the same session for delayed retrieval.
+- **Practicar**: select from the current vocabulary list, then type each chosen word you hear. After a first mistake you can retry; after a second one the spelling is revealed, hidden again, and must be typed correctly once. A miss returns later in the same session for delayed retrieval.
 - **Cuaderno con lápiz**: write each selected word freely on a local canvas, compare it with the model and self-assess without OCR.
 - **Repasar errores**: the same flow, combining active errors with words whose spaced-review date has arrived.
-- **Simulacro**: the ten words exactly once in random order, with meaning illustrations but no revealed spelling or corrections until you submit. If speech is unsupported, or playback fails for a prompt, the Spanish cue is shown as a fallback for that prompt.
+- **Simulacro**: every word in the selected list exactly once in random order, with meaning illustrations but no revealed spelling or corrections until you submit. If speech is unsupported, or playback fails for a prompt, the Spanish cue is shown as a fallback for that prompt.
 - **Resultado** (`Has terminado`): score, best mock score, words to revisit, a suggested next step, and sharing with the app URL (Web Share, clipboard, or manual copy).
 
 ## Privacy

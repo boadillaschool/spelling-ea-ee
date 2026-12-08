@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Dos tazas sobre una bandeja</title>
+  <desc id="descripcion">Bandeja: una bandeja ancha con un borde elevado y dos asas sostiene dos tazas. Las tazas están apoyadas juntas sobre la superficie de la bandeja.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="bandeja">
+      <path d="M59 131Q23 115 24 135Q27 148 53 148M261 131Q297 115 296 135Q293 148 267 148" fill="none" stroke-width="5"/>
+      <path d="M45 138Q160 109 275 138L271 154Q160 191 49 154Z" fill="#6896B7"/>
+      <ellipse cx="160" cy="138" rx="115" ry="31" fill="#CFE3EC"/>
+      <ellipse cx="160" cy="138" rx="102" ry="22" fill="#FBF7EE" stroke="#6896B7"/>
+    </g>
+    <ellipse cx="109" cy="134" rx="37" ry="9" fill="#CFE3EC"/>
+    <ellipse cx="209" cy="129" rx="37" ry="9" fill="#CFE3EC"/>
+    <g id="taza-1">
+      <path d="M134 90Q156 85 156 103Q156 119 134 117V108Q146 109 146 102Q146 96 134 99Z" fill="#7CAD96"/>
+      <path d="M82 84H136L132 121Q130 134 109 135Q87 134 86 121Z" fill="#146B63"/>
+      <ellipse cx="109" cy="84" rx="27" ry="9" fill="#FBF7EE"/>
+      <ellipse cx="109" cy="85" rx="19" ry="4" fill="#B5864F" stroke="none"/>
+      <path d="M93 100L95 118" fill="none" stroke="#7CAD96" stroke-width="4"/>
+    </g>
+    <g id="taza-2">
+      <path d="M234 80Q256 75 256 94Q256 110 234 109V100Q246 101 246 94Q246 87 234 90Z" fill="#F1D4A2"/>
+      <path d="M182 75H236L232 116Q230 129 209 130Q187 129 186 116Z" fill="#F2C14E"/>
+      <ellipse cx="209" cy="75" rx="27" ry="9" fill="#FBF7EE"/>
+      <ellipse cx="209" cy="76" rx="19" ry="4" fill="#B5864F" stroke="none"/>
+      <path d="M194 92L196 111" fill="none" stroke="#FBF7EE" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

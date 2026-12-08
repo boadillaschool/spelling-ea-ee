@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Un caballo come heno</title>
+  <desc id="descripcion">Heno: un caballo inclina la cabeza para comer de un montón de hierba seca. Los tallos amarillos de heno están amontonados delante de su hocico.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 181Q162 172 290 182" fill="none" stroke="#7CAD96"/>
+    <g id="caballo">
+      <path d="M71 100L65 168H77L92 109M132 106L143 168H155L153 103" fill="#B5864F"/>
+      <path d="M69 84Q47 75 44 108L38 123Q55 120 59 104L69 102" fill="#594235"/>
+      <path d="M64 83Q78 65 124 72L147 77L164 67Q180 74 188 97L212 115Q223 131 212 140Q198 145 184 127L167 115L150 104Q123 129 82 115Q62 108 64 83Z" fill="#BE805C"/>
+      <path d="M76 107L81 175H96L99 115M142 110L158 175H172L161 104" fill="#BE805C"/>
+      <path d="M64 166H78V173H63ZM142 166H156V173H142ZM80 171H96V179H80ZM157 171H174V179H157Z" fill="#594235"/>
+      <path d="M146 76L152 60L158 55L162 66L167 54L175 55L174 72" fill="#BE805C"/>
+      <path d="M146 78Q148 66 159 64Q178 75 184 95L176 103Q167 80 155 79Z" fill="#594235"/>
+      <path d="M196 122Q207 117 214 126Q219 136 210 140Q201 143 193 134Z" fill="#F1D4A2"/>
+      <circle cx="188" cy="107" r="3" fill="#17324D"/>
+      <circle cx="209" cy="131" r="2" fill="#594235" stroke="none"/>
+    </g>
+    <g id="heno">
+      <path d="M178 178L189 164L194 148L208 153L222 143L234 151L250 148L255 162L277 178Z" fill="#F1D4A2"/>
+      <path d="M184 175L211 157M195 177L201 155M210 177L221 151M220 174L239 157M236 177L247 156M252 177L257 167M196 164L226 174M218 156L254 173M229 147L238 170M269 175L248 164" fill="none" stroke="#B5864F" stroke-width="2"/>
+      <path d="M205 140L196 152M208 141L209 155M212 140L219 150" fill="none" stroke="#B5864F" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

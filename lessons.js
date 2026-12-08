@@ -119,6 +119,21 @@ const AR_WORDS = Object.freeze([
   { id: 'mother', word: 'Mother', pattern: null, cue: 'madre', sentence: 'My mother gives me a hug.' },
 ].map(Object.freeze));
 
+const LONG_A_WORDS = Object.freeze([
+  Object.freeze({ id: 'tail', word: 'tail', pattern: 'ai', cue: 'cola', sentence: 'The dog wags its tail.' }),
+  Object.freeze({ id: 'tray', word: 'tray', pattern: 'ay', cue: 'bandeja', sentence: 'The cups are on the tray.' }),
+  Object.freeze({ id: 'scales', word: 'scales', pattern: 'a…e', cue: 'balanza', sentence: 'The scales show how much the apples weigh.' }),
+  Object.freeze({ id: 'chain', word: 'chain', pattern: 'ai', cue: 'cadena', sentence: 'The bike has a metal chain.' }),
+  Object.freeze({ id: 'clay', word: 'clay', pattern: 'ay', cue: 'arcilla', sentence: 'I make a pot with clay.' }),
+  Object.freeze({ id: 'space', word: 'space', pattern: 'a…e', cue: 'espacio exterior', sentence: 'The rocket flies into space.' }),
+  Object.freeze({ id: 'waist', word: 'waist', pattern: 'ai', cue: 'cintura', sentence: 'The belt goes around my waist.' }),
+  Object.freeze({ id: 'hay', word: 'hay', pattern: 'ay', cue: 'heno', sentence: 'The horse eats hay.' }),
+  Object.freeze({ id: 'skateboard', word: 'skateboard', pattern: 'a…e', cue: 'monopatín', sentence: 'I ride my skateboard in the park.' }),
+  Object.freeze({ id: 'sunday', word: 'Sunday', pattern: 'ay', cue: 'domingo', sentence: 'Sunday comes after Saturday.' }),
+  UR_WORDS.find(item => item.id === 'only'),
+  Object.freeze({ id: 'once', word: 'once', pattern: null, cue: 'una vez', sentence: 'I knocked on the door once.' }),
+]);
+
 export const LESSONS = Object.freeze([
   Object.freeze({
     id: '2026-09-25', date: 'Viernes 25 de septiembre de 2026', shortDate: '25/09/2026',
@@ -179,6 +194,12 @@ export const LESSONS = Object.freeze([
     title: 'Palabras con ar', patterns: Object.freeze(['ar']),
     intro: 'Fíjate en las letras ar de «Party» y «Park». Escucha cada palabra y recuerda cómo se escribe. También practicamos «Father» y «Mother», dos palabras especiales.',
     words: AR_WORDS, storageKey: 'spelling-ea-ee:list:2026-11-27:v1',
+  }),
+  Object.freeze({
+    id: '2026-12-08', date: 'Añadida el 8 de diciembre de 2026', shortDate: '08/12/2026',
+    title: 'El sonido /eɪ/: ai, ay y a…e', patterns: Object.freeze(['ai', 'ay', 'a…e']),
+    intro: 'Escucha ai en «tail», ay en «tray» y las letras separadas a…e en «space». Fíjate también en a…e dentro de «scales» y «skateboard». Recuerda la mayúscula de «Sunday». «Only» y «once» son palabras especiales.',
+    words: LONG_A_WORDS, storageKey: 'spelling-ea-ee:list:2026-12-08:v1',
   }),
 ]);
 

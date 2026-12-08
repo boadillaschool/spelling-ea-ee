@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">La cola de un perro</title>
+  <desc id="descripcion">Cola: un perro marrón mueve su cola larga y curvada. Un círculo y una flecha señalan esa parte de su cuerpo, detrás de las patas traseras.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="156" cy="180" rx="115" ry="6" fill="#CFE3EC" stroke="none"/>
+    <circle cx="234" cy="96" r="47" fill="none" stroke="#F2C14E" stroke-width="4"/>
+    <g id="perro">
+      <path d="M94 118L91 170H107L116 128M157 128L162 170H178L181 119" fill="#B5864F"/>
+      <path d="M87 116Q87 89 121 88L168 94Q194 99 194 124Q190 147 163 145L119 140Q90 140 87 116Z" fill="#BE805C"/>
+      <path d="M98 127L102 175H119L122 137M171 133L179 175H196L184 127" fill="#BE805C"/>
+      <path d="M101 175H121M178 175H198" fill="none" stroke-width="4"/>
+      <path d="M111 106L116 72Q111 46 84 48Q61 49 61 74L44 79Q37 86 43 94L65 100Q85 112 111 106Z" fill="#BE805C"/>
+      <path d="M96 51Q118 54 116 84Q113 99 101 93L91 66Z" fill="#594235"/>
+      <path d="M46 78Q39 77 39 85Q44 91 50 85Z" fill="#17324D"/>
+      <circle cx="73" cy="69" r="3" fill="#17324D"/>
+      <path d="M51 94Q65 99 70 91" fill="none"/>
+      <path d="M85 107L109 115" fill="none" stroke="#146B63" stroke-width="7"/>
+    </g>
+    <path id="cola-destacada" d="M187 116Q222 119 231 63Q251 75 244 103Q234 132 191 133Z" fill="#BE805C"/>
+    <path d="M231 63Q241 72 244 82L235 88Q234 74 231 63Z" fill="#F1D4A2" stroke="none"/>
+    <path d="M259 65Q266 80 265 92M273 61Q281 82 278 100" fill="none" stroke="#7CAD96"/>
+    <path d="M280 153L252 130M253 141L252 130L263 130" fill="none" stroke="#146B63" stroke-width="3.5"/>
+  </g>
+</svg>

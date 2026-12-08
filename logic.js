@@ -531,8 +531,10 @@ export function splitByPattern(word, pattern) {
 export function getHighlightedParts(word, pattern) {
   const split = /^([aeiou])…e$/.exec(pattern ?? '');
   if (split) {
-    // The final e may end the word or a word inside a phrase, as in `wake up`.
-    const match = new RegExp(`^(.*)(${split[1]})([^aeiou\\s])(e)(\\s.*)?$`).exec(word);
+    // Keep plural endings and the approved skate+board compound outside the marks.
+    // Do not infer split-vowel patterns in arbitrary compound words.
+    const suffix = pattern === 'a…e' && word === 'skateboard' ? 'board' : 's?';
+    const match = new RegExp(`^(.*)(${split[1]})([^aeiou\\s])(e)(${suffix}(?:\\s.*)?)$`).exec(word);
     if (!match) return [{ text: word, highlighted: false }];
     return [
       { text: match[1], highlighted: false },

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">El cinturón rodea la cintura</title>
+  <desc id="descripcion">Cintura: una persona vestida con camiseta y pantalón lleva un cinturón alrededor de la parte central del cuerpo. Un óvalo y una flecha señalan la cintura, entre el pecho y las caderas.</desc>
+  <g stroke="#17324D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="persona-vestida">
+      <path d="M148 64V77H173V64" fill="#E5B18A"/>
+      <circle cx="160" cy="43" r="24" fill="#E5B18A"/>
+      <path d="M137 41Q132 17 157 17Q184 14 185 40L175 32Q159 37 148 29L142 44Z" fill="#594235"/>
+      <path d="M150 44H151M169 44H170M153 56Q160 61 167 55" fill="none" stroke-width="2"/>
+      <path d="M124 90L109 125L114 139Q115 146 108 147Q103 147 101 141L96 127L111 85Z" fill="#E5B18A"/>
+      <path d="M196 90L211 125L206 139Q205 146 212 147Q217 147 219 141L224 127L209 85Z" fill="#E5B18A"/>
+      <path d="M143 73Q160 84 177 73L199 79L212 99L194 108L187 96L193 138H127L133 96L126 108L108 99L121 79Z" fill="#146B63"/>
+      <path d="M128 137H192L198 184H171L160 155L149 184H122Z" fill="#477DA6"/>
+      <path d="M138 143Q140 156 129 158M182 143Q180 156 191 158" fill="none" stroke="#CFE3EC" stroke-width="1.8"/>
+      <g id="cinturon">
+        <path d="M127 130Q160 135 193 130L194 140Q160 145 126 140Z" fill="#594235"/>
+        <rect x="151" y="130" width="18" height="13" rx="2" fill="#F2C14E"/>
+        <path d="M157 134H165V139H157Z" fill="#594235" stroke="none"/>
+      </g>
+    </g>
+    <ellipse id="cintura-destacada" cx="160" cy="135" rx="62" ry="20" fill="none" stroke="#F2C14E" stroke-width="3.5"/>
+    <path d="M278 115L232 130M241 120L232 130L246 133" fill="none" stroke="#146B63" stroke-width="3.5"/>
+  </g>
+</svg>

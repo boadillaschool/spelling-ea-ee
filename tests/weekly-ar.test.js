@@ -30,7 +30,7 @@ test('27 November resolves the exact confirmed AR curriculum with an addition da
     words: WORDS,
     storageKey: 'spelling-ea-ee:list:2026-11-27:v1',
   });
-  assert.equal(LESSONS.at(-1), lesson, 'append the new lesson without replacing an earlier list');
+  assert.equal(LESSONS.find(item => item.id === '2026-11-27'), lesson, 'preserve the existing AR lesson');
   assert.equal(new Set(LESSONS.map(item => item.storageKey)).size, LESSONS.length);
   assert.equal(getLessonHref(lesson), './?list=2026-11-27');
   assert.deepEqual(ALL_WORDS.filter(item => WORDS.some(word => word.id === item.id)), WORDS);
